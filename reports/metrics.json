@@ -1,0 +1,34 @@
+{
+  "eda": {
+    "n_rows": 5572,
+    "n_classes": 2,
+    "avg_word_count": 15.6,
+    "class_distribution": {
+      "0": 4825,
+      "1": 747
+    }
+  },
+  "evaluation": {
+    "best_model": "LinearSVC",
+    "models": {
+      "MultinomialNB": {
+        "accuracy": 0.9677,
+        "precision": 1.0,
+        "recall": 0.7584,
+        "f1": 0.8626
+      },
+      "LogisticRegression": {
+        "accuracy": 0.9677,
+        "precision": 1.0,
+        "recall": 0.7584,
+        "f1": 0.8626
+      },
+      "LinearSVC": {
+        "accuracy": 0.9803,
+        "precision": 0.9847,
+        "recall": 0.8658,
+        "f1": 0.9214
+      }
+    }
+  }
+}
